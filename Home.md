@@ -1,1 +1,3 @@
 Welcome to the CompTia-Sec-Study-Guide wiki!
+
+Sec-110 Evernote: https://www.evernote.com/client/web#/notebook/45f2cfeb-0a31-ea7a-ba5a-2c3123c35e02/
