@@ -5,3 +5,10 @@ As described, the CompTia Sec+ exam will ensure a successful candidate has the k
 * Operate with an awareness of applicable regulations and policies
 * Identify, analyze, and respond to security events/incidents
 
+The CompTia Sec+ exam contains 5 exam objectives, or domains
+* General Security Concepts (12%)
+* Threats, Vulnerabilities, and Mitigations (22%)
+* Security Architecture (18%)
+* Security Operations (28%)
+* Security Program Management and Oversight (20%)
+
