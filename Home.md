@@ -4,4 +4,4 @@
 
 #### Objective 1
 
-[1.1 Security Controls](https://github.com/wetzel7/CompTia-Sec-Study-Guide/wiki/1.1-Security-Controls) | [text](url)
+[1.1 Security Controls](https://github.com/wetzel7/CompTia-Sec-Study-Guide/wiki/1.1-Security-Controls) | [1.2 Security Concepts](https://github.com/wetzel7/CompTia-Sec-Study-Guide/wiki/1.2-Security-Concepts)
