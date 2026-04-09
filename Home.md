@@ -2,4 +2,4 @@
 
 [Sec-110 Evernote](https://www.evernote.com/client/web#/notebook/45f2cfeb-0a31-ea7a-ba5a-2c3123c35e02/) | [Domain Breakdown](https://github.com/wetzel7/CompTia-Sec-Study-Guide/wiki/Domain-Breakdownl)
 
-#### Section 1
+#### Objective 1
